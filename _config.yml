@@ -1,0 +1,9 @@
+title: InsureParcel Legal
+theme: minima
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+# Optional: set a pretty permalink style
+permalink: pretty
+# Optional: Google Analytics or other settings can be added later
